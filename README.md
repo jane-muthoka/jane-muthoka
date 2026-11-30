@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&center=true&vCenter=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Jane+Muthoka" alt="Typing SVG" />
 </h1>
 
-<h3 align="center">🧠 Data Scientist | 🤖 AI/ML Engineer | 🌐 Web Developer</h3>
+<h3 align="center">🧠 All things data </h3>
 
 <p align="center">
   <a href="tel:+254113850119" target="_blank">
@@ -13,19 +13,15 @@
 ---
 
 ### 👩‍💻 About Me
-🔬 I'm a passionate **Data Scientist and AI/ML enthusiast** who builds predictive models to solve real-world problems using data.
+🔬 Data Engineering
 
-🌐 I'm currently learning to build **scalable web applications** that combine clean design with powerful functionality.
+🌐 Data Analytics
 
-🚀 I love exploring the intersection of machine learning and software development, from backend logic to user interfaces.
+🚀 Data Science
 
-👩🏽‍💻 I enjoy building tech communities, mentoring peers, and creating spaces where developers can learn and grow together.
+👩🏽‍💻 Road to senior DS
 
-💬 Ask me about data-analytics, data science and data analytics(will tell you when to ask me about web development)
-
-📞 Available for collaboration email me at janemuthoka5@gmail.com
-
-🌱 Always upskilling😊
+🌐 Any other tech stuff for fun
 
 ---
 

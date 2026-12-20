@@ -38,7 +38,7 @@
 
 ---
 
-### 🚀 Skills & Interests
+### 🚀 Skills & Interests.
 
 - **Languages**: Python, R, SQL, JavaScript, HTML, CSS
 - **Frameworks**: Flask, FastAPI, Node.js, React.js  

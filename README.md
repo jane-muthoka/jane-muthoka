@@ -12,7 +12,7 @@
 
 ---
 
-### 👩‍💻 About Me.
+### 👩‍💻 About Me
 🔬 Data Engineering
 
 🌐 Data Analytics

@@ -21,7 +21,7 @@
 
 👩🏽‍💻 Road to senior DS
 
-🌐 Any other tech stuff for fun
+🌐 Any other tech stuff for fun.
 
 ---
 
